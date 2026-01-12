@@ -6,7 +6,7 @@
 				"name": "Jack Daniel's Old No.7",
 				"name_ru": "Джек Дэниелс Олд №7",
 				"price": 3200,
-				"image": "https://example.com/images/jack_daniels.jpg",
+				"image": "https://dorofo.github.io/sell-json-release/json/img/whisky/Jack Daniel's Old No.7 Tennessee Whiskey.jpg",
 				"available": true
 			},
 			{
@@ -14,7 +14,7 @@
 				"name": "Jameson Irish Whiskey",
 				"name_ru": "Джеймсон Айриш Виски",
 				"price": 2800,
-				"image": "https://example.com/images/jameson.jpg",
+				"image": "https://dorofo.github.io/sell-json-release/json/img/whisky/Jameson.jpg",
 				"available": true
 			},
 			{
@@ -22,138 +22,198 @@
 				"name": "Macallan 12 Years Old",
 				"name_ru": "Макаллан 12 лет",
 				"price": 8500,
-				"image": "https://example.com/images/macallan.jpg",
-				"available": false
+				"image": "https://dorofo.github.io/sell-json-release/json/img/whisky/The Macallan Sherry Oak 12 Years Old.jpg",
+				"available": true
+			},
+			{
+				"id": 19,
+				"name": "Ballantine's Finest",
+				"name_ru": "Баллантайнс Файнест",
+				"price": 1800,
+				"image": "https://dorofo.github.io/sell-json-release/json/img/whisky/Ballantine's Finest.jpg",
+				"available": true
+			},
+			{
+				"id": 20,
+				"name": "Chivas Regal 18 Years Old",
+				"name_ru": "Чивас Ригал 18 лет",
+				"price": 12000,
+				"image": "https://dorofo.github.io/sell-json-release/json/img/whisky/Chivas Regal 18 Years Old.jpg",
+				"available": true
+			},
+			{
+				"id": 21,
+				"name": "Jim Beam Honey",
+				"name_ru": "Джим Бим Хони",
+				"price": 2400,
+				"image": "https://dorofo.github.io/sell-json-release/json/img/whisky/Jim Beam Honey.jpg",
+				"available": true
+			},
+			{
+				"id": 22,
+				"name": "Johnnie Walker Red Label",
+				"name_ru": "Джонни Уокер Ред Лабел",
+				"price": 2100,
+				"image": "https://dorofo.github.io/sell-json-release/json/img/whisky/Johnnie Walker Red Label.jpg",
+				"available": true
+			},
+			{
+				"id": 23,
+				"name": "Steersman Apple",
+				"name_ru": "Стирсман Эпл",
+				"price": 1900,
+				"image": "https://dorofo.github.io/sell-json-release/json/img/whisky/Steersman Apple.jpg",
+				"available": true
+			},
+			{
+				"id": 24,
+				"name": "The Macallan Triple Cask Matured 12 Years Old",
+				"name_ru": "Макаллан Трипл Каск Мэтьюред 12 лет",
+				"price": 9000,
+				"image": "https://dorofo.github.io/sell-json-release/json/img/whisky/The Macallan Triple Cask Matured 12 Years Old.jpg",
+				"available": true
 			}
 		],
 		"vodka": [
 			{
 				"id": 4,
-				"name": "Beluga Noble",
-				"name_ru": "Белуга Нобл",
+				"name": "Белая сова Классическая",
+				"name_ru": "Белая сова Классическая",
 				"price": 2200,
-				"image": "https://example.com/images/beluga.jpg",
+				"image": "https://dorofo.github.io/sell-json-release/json/img/vodka/Белая сова Классическая.jpg",
 				"available": true
 			},
 			{
 				"id": 5,
-				"name": "Russian Standard Original",
-				"name_ru": "Рашен Стандарт Ориджинал",
+				"name": "Беленькая Клюквенная",
+				"name_ru": "Беленькая Клюквенная",
 				"price": 850,
-				"image": "https://example.com/images/russian_standard.jpg",
+				"image": "https://dorofo.github.io/sell-json-release/json/img/vodka/Беленькая Клюквенная.jpg",
 				"available": true
-			},
-			{
-				"id": 6,
-				"name": "Finlandia",
-				"name_ru": "Финляндия",
-				"price": 1100,
-				"image": "https://example.com/images/finlandia.jpg",
-				"available": false
 			}
 		],
 		"wine": [
 			{
 				"id": 7,
-				"name": "Château Margaux 2018",
-				"name_ru": "Шато Марго 2018",
+				"name": "Concha y Toro Frontera Merlot",
+				"name_ru": "Конча и Торо Фронтера Мерло",
 				"price": 12500,
-				"image": "https://example.com/images/margaux.jpg",
+				"image": "https://dorofo.github.io/sell-json-release/json/img/wine/Concha y Toro Frontera Merlot.jpg",
 				"available": true
 			},
 			{
 				"id": 8,
-				"name": "Santa Margherita Pinot Grigio",
-				"name_ru": "Санта Маргерита Пино Гриджио",
+				"name": "Frontera Spritzer White Elderflower",
+				"name_ru": "Фронтера Спритцер Уайт Элдерфлауэр",
 				"price": 3100,
-				"image": "https://example.com/images/pinot_grigio.jpg",
+				"image": "https://dorofo.github.io/sell-json-release/json/img/wine/Frontera Spritzer White Elderflower.jpg",
 				"available": true
 			},
 			{
 				"id": 9,
-				"name": "Zinfandel Ravenswood",
-				"name_ru": "Зинфандель Рейвенсвуд",
+				"name": "Palo Alto Chardonnay Pedro Jimenez",
+				"name_ru": "Пало Алто Шардоне Педро Хименес",
 				"price": 2700,
-				"image": "https://example.com/images/zinfandel.jpg",
+				"image": "https://dorofo.github.io/sell-json-release/json/img/wine/Palo Alto Chardonnay Pedro Jimenez .jpg",
 				"available": true
 			}
 		],
 		"champagne": [
 			{
 				"id": 10,
-				"name": "Moët & Chandon Imperial",
-				"name_ru": "Моэт энд Шандон Империал",
+				"name": "Bruni Asti DOCG",
+				"name_ru": "Бруни Асти ДОКГ",
 				"price": 5200,
-				"image": "https://example.com/images/moet.jpg",
+				"image": "https://dorofo.github.io/sell-json-release/json/img/champagne/Bruni Asti DOCG.jpg",
 				"available": true
 			},
 			{
 				"id": 11,
-				"name": "Veuve Clicquot Yellow Label",
-				"name_ru": "Вев Клико Йеллоу Лабел",
+				"name": "Sempre Prosecco Treviso DOC Brut",
+				"name_ru": "Семпре Просекко Тревизо ДОК Брют",
 				"price": 5800,
-				"image": "https://example.com/images/veuve_clicquot.jpg",
-				"available": false
-			},
-			{
-				"id": 12,
-				"name": "Abrau-Durso Light Brut",
-				"name_ru": "Абрау-Дюрсо Лайт Брют",
-				"price": 1800,
-				"image": "https://example.com/images/abrau_durso.jpg",
+				"image": "https://dorofo.github.io/sell-json-release/json/img/champagne/Sempre Prosecco Treviso DOC Brut.jpg",
 				"available": true
 			}
 		],
 		"strong_alcohol": [
 			{
 				"id": 13,
-				"name": "Havana Club 7 Años",
-				"name_ru": "Хавана Клаб 7 Аньос",
+				"name": "Вермут",
+				"name_ru": "Вермут",
 				"price": 2900,
-				"image": "https://example.com/images/havana_club.jpg",
+				"image": "https://dorofo.github.io/sell-json-release/json/img/strong_alcohol/Вермут.jpg",
 				"available": true
-			},
-			{
-				"id": 14,
-				"name": "Beefeater London Dry Gin",
-				"name_ru": "Бифитер Лондон Драй Джин",
-				"price": 2100,
-				"image": "https://example.com/images/beefeater.jpg",
-				"available": true
-			},
-			{
-				"id": 15,
-				"name": "Jägermeister",
-				"name_ru": "Егермейстер",
-				"price": 2300,
-				"image": "https://example.com/images/jagermeister.jpg",
-				"available": false
 			}
 		],
 		"beer": [
 			{
 				"id": 16,
-				"name": "Guinness Draught",
-				"name_ru": "Гиннесс Драфт",
+				"name": "Asahi Super Dry",
+				"name_ru": "Асахи Супер Драй",
 				"price": 350,
-				"image": "https://example.com/images/guinness.jpg",
+				"image": "https://dorofo.github.io/sell-json-release/json/img/beer/Asahi Super Dry.jpg",
 				"available": true
 			},
 			{
 				"id": 17,
-				"name": "Heineken",
-				"name_ru": "Хайнекен",
+				"name": "Corona Extra",
+				"name_ru": "Корона Экстра",
 				"price": 220,
-				"image": "https://example.com/images/heineken.jpg",
+				"image": "https://dorofo.github.io/sell-json-release/json/img/beer/Corona Extra.jpg",
 				"available": true
 			},
 			{
 				"id": 18,
-				"name": "Baltika No.9",
-				"name_ru": "Балтика №9",
+				"name": "Harbin",
+				"name_ru": "Харбин",
 				"price": 120,
-				"image": "https://example.com/images/baltika9.jpg",
-				"available": false
+				"image": "https://dorofo.github.io/sell-json-release/json/img/beer/Harbin.jpg",
+				"available": true
+			}
+		],
+		"tequila": [
+			{
+				"id": 25,
+				"name": "Agavita Gold",
+				"name_ru": "Агавита Голд",
+				"price": 2500,
+				"image": "https://dorofo.github.io/sell-json-release/json/img/tequila/Agavita Gold.jpg",
+				"available": true
+			}
+		],
+		"cognac": [
+			{
+				"id": 26,
+				"name": "Camus VSOP Intensely Aromatic",
+				"name_ru": "Камус ВСОП Интенсли Ароматик",
+				"price": 4500,
+				"image": "https://dorofo.github.io/sell-json-release/json/img/cognac/Camus VSOP Intensely Aromatic.jpg",
+				"available": true
+			},
+			{
+				"id": 27,
+				"name": "Hennessy V.S.O.P.",
+				"name_ru": "Хеннесси В.С.О.П.",
+				"price": 6800,
+				"image": "https://dorofo.github.io/sell-json-release/json/img/cognac/Hennessy V.S.O.P. .jpg",
+				"available": true
+			},
+			{
+				"id": 28,
+				"name": "Old Kenigsberg XO",
+				"name_ru": "Олд Кенигсберг ХО",
+				"price": 5500,
+				"image": "https://dorofo.github.io/sell-json-release/json/img/cognac/Old Kenigsberg XO.jpg",
+				"available": true
+			},
+			{
+				"id": 29,
+				"name": "Ной Араспел",
+				"name_ru": "Ной Араспел",
+				"price": 3200,
+				"image": "https://dorofo.github.io/sell-json-release/json/img/cognac/Ной Араспел.jpg",
+				"available": true
 			}
 		]
 	}
